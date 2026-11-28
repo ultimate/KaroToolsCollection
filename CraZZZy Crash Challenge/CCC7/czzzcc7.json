@@ -1292,18 +1292,7 @@
       "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.1.1 - Bagger Variante 1 | 5er Challenge | ZZZ=2",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -1625492240
-        }
-      },
+      "map" : 13801,
       "players" : [ 277, 326, 3348, 725, 1823 ],
       "options" : {
         "zzz" : 2,
@@ -1311,21 +1300,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151368,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.1.2 - Bagger Variante 1 | 5er Challenge | ZZZ=2",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -1625492240
-        }
-      },
+      "map" : 13842,
       "players" : [ 2345, 875, 516, 2411, 1230 ],
       "options" : {
         "zzz" : 2,
@@ -1333,21 +1313,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151369,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.1.3 - Bagger Variante 1 | 5er Challenge | ZZZ=2",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -1625492240
-        }
-      },
+      "map" : 13843,
       "players" : [ 213, 518, 2231, 1629, 2226 ],
       "options" : {
         "zzz" : 2,
@@ -1355,21 +1326,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151370,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.1.4 - Bagger Variante 1 | 5er Challenge | ZZZ=2",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -1625492240
-        }
-      },
+      "map" : 13844,
       "players" : [ 3273, 1411, 2868, 3244, 1175 ],
       "options" : {
         "zzz" : 2,
@@ -1377,21 +1339,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151371,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.1.5 - Bagger Variante 1 | 5er Challenge | ZZZ=2",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -1625492240
-        }
-      },
+      "map" : 13845,
       "players" : [ 1722, 3238, 1989, 2894, 2937 ],
       "options" : {
         "zzz" : 2,
@@ -1399,21 +1352,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151372,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.2.1 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -696034831
-        }
-      },
+      "map" : 13846,
       "players" : [ 2345, 725, 1989, 3244, 1629 ],
       "options" : {
         "zzz" : 1,
@@ -1421,21 +1365,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151373,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.2.2 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -696034831
-        }
-      },
+      "map" : 13847,
       "players" : [ 2226, 875, 2894, 1823, 213 ],
       "options" : {
         "zzz" : 1,
@@ -1443,21 +1378,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151374,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.2.3 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -696034831
-        }
-      },
+      "map" : 13848,
       "players" : [ 277, 2411, 2937, 1175, 518 ],
       "options" : {
         "zzz" : 1,
@@ -1465,21 +1391,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151375,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.2.4 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -696034831
-        }
-      },
+      "map" : 13849,
       "players" : [ 3273, 2231, 1722, 1230, 3238 ],
       "options" : {
         "zzz" : 1,
@@ -1487,21 +1404,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151376,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.2.5 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -696034831
-        }
-      },
+      "map" : 13850,
       "players" : [ 326, 1411, 516, 2868, 3348 ],
       "options" : {
         "zzz" : 1,
@@ -1509,21 +1417,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151377,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.3.1 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -1306945888
-        }
-      },
+      "map" : 13851,
       "players" : [ 2937, 725, 2226, 2411, 2868 ],
       "options" : {
         "zzz" : 1,
@@ -1531,21 +1430,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151378,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.3.2 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -1306945888
-        }
-      },
+      "map" : 13852,
       "players" : [ 3273, 875, 518, 3348, 1989 ],
       "options" : {
         "zzz" : 1,
@@ -1553,21 +1443,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151379,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.3.3 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -1306945888
-        }
-      },
+      "map" : 13853,
       "players" : [ 516, 2231, 1823, 2894, 1629 ],
       "options" : {
         "zzz" : 1,
@@ -1575,21 +1456,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151380,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.3.4 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -1306945888
-        }
-      },
+      "map" : 13854,
       "players" : [ 277, 3244, 213, 1722, 1175 ],
       "options" : {
         "zzz" : 1,
@@ -1597,21 +1469,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151381,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.3.5 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -1306945888
-        }
-      },
+      "map" : 13855,
       "players" : [ 326, 1230, 2345, 3238, 1411 ],
       "options" : {
         "zzz" : 1,
@@ -1619,21 +1482,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151382,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.4.1 - Bagger Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -298040494
-        }
-      },
+      "map" : 13856,
       "players" : [ 1722, 1823, 725, 1411, 1989 ],
       "options" : {
         "zzz" : 0,
@@ -1641,21 +1495,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151383,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.4.2 - Bagger Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -298040494
-        }
-      },
+      "map" : 13857,
       "players" : [ 326, 1629, 2937, 3238, 875 ],
       "options" : {
         "zzz" : 0,
@@ -1663,21 +1508,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151384,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.4.3 - Bagger Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -298040494
-        }
-      },
+      "map" : 13858,
       "players" : [ 3348, 1230, 1175, 2894, 2226 ],
       "options" : {
         "zzz" : 0,
@@ -1685,21 +1521,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151385,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.4.4 - Bagger Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -298040494
-        }
-      },
+      "map" : 13859,
       "players" : [ 516, 2411, 277, 3273, 2231 ],
       "options" : {
         "zzz" : 0,
@@ -1707,21 +1534,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151386,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.4.5 - Bagger Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -298040494
-        }
-      },
+      "map" : 13860,
       "players" : [ 518, 2868, 213, 3244, 2345 ],
       "options" : {
         "zzz" : 0,
@@ -1729,21 +1547,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151387,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.5.1 - Bagger Variante 1 | 5er Challenge | ZZZ=2",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -250926840
-        }
-      },
+      "map" : 13861,
       "players" : [ 1230, 2937, 3273, 213, 3348 ],
       "options" : {
         "zzz" : 2,
@@ -1751,21 +1560,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151388,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.5.2 - Bagger Variante 1 | 5er Challenge | ZZZ=2",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -250926840
-        }
-      },
+      "map" : 13862,
       "players" : [ 3238, 1175, 2345, 1722, 2226 ],
       "options" : {
         "zzz" : 2,
@@ -1773,21 +1573,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151389,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.5.3 - Bagger Variante 1 | 5er Challenge | ZZZ=2",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -250926840
-        }
-      },
+      "map" : 13863,
       "players" : [ 1823, 2411, 1411, 518, 2894 ],
       "options" : {
         "zzz" : 2,
@@ -1795,21 +1586,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151390,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.5.4 - Bagger Variante 1 | 5er Challenge | ZZZ=2",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -250926840
-        }
-      },
+      "map" : 13864,
       "players" : [ 326, 1629, 277, 2868, 2231 ],
       "options" : {
         "zzz" : 2,
@@ -1817,21 +1599,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151391,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.5.5 - Bagger Variante 1 | 5er Challenge | ZZZ=2",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -250926840
-        }
-      },
+      "map" : 13865,
       "players" : [ 516, 725, 3244, 1989, 875 ],
       "options" : {
         "zzz" : 2,
@@ -1839,21 +1612,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151392,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.6.1 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -649777857
-        }
-      },
+      "map" : 13866,
       "players" : [ 3244, 2894, 277, 2226, 2937 ],
       "options" : {
         "zzz" : 1,
@@ -1861,21 +1625,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151393,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.6.2 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -649777857
-        }
-      },
+      "map" : 13867,
       "players" : [ 3273, 1411, 875, 2345, 1722 ],
       "options" : {
         "zzz" : 1,
@@ -1883,21 +1638,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151394,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.6.3 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -649777857
-        }
-      },
+      "map" : 13868,
       "players" : [ 1823, 2868, 1230, 1989, 1175 ],
       "options" : {
         "zzz" : 1,
@@ -1905,21 +1651,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151395,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.6.4 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -649777857
-        }
-      },
+      "map" : 13869,
       "players" : [ 213, 725, 3238, 2411, 3348 ],
       "options" : {
         "zzz" : 1,
@@ -1927,21 +1664,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151396,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 3.6.5 - Bagger Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "bagger",
-        "settings" : {
-          "cpfreq" : 9,
-          "dimx" : 50,
-          "dimy" : 50,
-          "laenge" : 500,
-          "matschepampe" : 0,
-          "night" : false,
-          "seed" : -649777857
-        }
-      },
+      "map" : 13870,
       "players" : [ 518, 2231, 516, 326, 1629 ],
       "options" : {
         "zzz" : 1,
@@ -1949,21 +1677,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151397,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.1.1 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1770934274,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13890,
       "players" : [ 3238, 1175, 1629, 2411, 1411 ],
       "options" : {
         "zzz" : 0,
@@ -1971,21 +1690,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151435,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.1.2 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1770934274,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13891,
       "players" : [ 1722, 1230, 518, 2868, 875 ],
       "options" : {
         "zzz" : 0,
@@ -1993,21 +1703,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151436,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.1.3 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1770934274,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13892,
       "players" : [ 326, 2894, 3273, 2345, 1989 ],
       "options" : {
         "zzz" : 0,
@@ -2015,21 +1716,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151437,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.1.4 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1770934274,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13893,
       "players" : [ 2937, 725, 516, 1823, 213 ],
       "options" : {
         "zzz" : 0,
@@ -2037,21 +1729,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151438,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.1.5 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1770934274,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13894,
       "players" : [ 3348, 3244, 2231, 277, 2226 ],
       "options" : {
         "zzz" : 0,
@@ -2059,21 +1742,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151439,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.2.1 - Geradeaus Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1766677841,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13895,
       "players" : [ 3348, 2345, 1629, 725, 1722 ],
       "options" : {
         "zzz" : 1,
@@ -2081,21 +1755,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151440,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.2.2 - Geradeaus Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1766677841,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13896,
       "players" : [ 1823, 2411, 277, 2868, 875 ],
       "options" : {
         "zzz" : 1,
@@ -2103,21 +1768,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151441,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.2.3 - Geradeaus Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1766677841,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13897,
       "players" : [ 326, 1175, 213, 1989, 2226 ],
       "options" : {
         "zzz" : 1,
@@ -2125,21 +1781,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151442,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.2.4 - Geradeaus Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1766677841,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13898,
       "players" : [ 1411, 2937, 3244, 3273, 516 ],
       "options" : {
         "zzz" : 1,
@@ -2147,21 +1794,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151443,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.2.5 - Geradeaus Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1766677841,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13899,
       "players" : [ 2894, 2231, 1230, 518, 3238 ],
       "options" : {
         "zzz" : 1,
@@ -2169,21 +1807,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151444,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.3.1 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -1507591333,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13900,
       "players" : [ 2894, 2868, 3244, 1411, 725 ],
       "options" : {
         "zzz" : 0,
@@ -2191,21 +1820,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151445,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.3.2 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -1507591333,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13901,
       "players" : [ 1989, 2231, 3348, 1175, 875 ],
       "options" : {
         "zzz" : 0,
@@ -2213,21 +1833,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151446,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.3.3 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -1507591333,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13902,
       "players" : [ 2937, 2345, 1230, 1629, 2411 ],
       "options" : {
         "zzz" : 0,
@@ -2235,21 +1846,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151447,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.3.4 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -1507591333,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13903,
       "players" : [ 1722, 1823, 277, 518, 516 ],
       "options" : {
         "zzz" : 0,
@@ -2257,21 +1859,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151448,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.3.5 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -1507591333,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13904,
       "players" : [ 2226, 3238, 3273, 326, 213 ],
       "options" : {
         "zzz" : 0,
@@ -2279,21 +1872,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151449,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.4.1 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -71917273,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13905,
       "players" : [ 1722, 2231, 725, 1175, 2345 ],
       "options" : {
         "zzz" : 0,
@@ -2301,21 +1885,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151450,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.4.2 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -71917273,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13906,
       "players" : [ 516, 3238, 2868, 1989, 2411 ],
       "options" : {
         "zzz" : 0,
@@ -2323,21 +1898,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151451,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.4.3 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -71917273,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13907,
       "players" : [ 277, 1411, 213, 1629, 3348 ],
       "options" : {
         "zzz" : 0,
@@ -2345,21 +1911,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151452,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.4.4 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -71917273,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13908,
       "players" : [ 2226, 875, 518, 3273, 1230 ],
       "options" : {
         "zzz" : 0,
@@ -2367,21 +1924,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151453,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.4.5 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -71917273,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13909,
       "players" : [ 1823, 326, 3244, 2894, 2937 ],
       "options" : {
         "zzz" : 0,
@@ -2389,21 +1937,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151454,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.5.1 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -1347465837,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13910,
       "players" : [ 1823, 1175, 3273, 2411, 326 ],
       "options" : {
         "zzz" : 0,
@@ -2411,21 +1950,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151455,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.5.2 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -1347465837,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13911,
       "players" : [ 213, 518, 1989, 2937, 2231 ],
       "options" : {
         "zzz" : 0,
@@ -2433,21 +1963,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151456,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.5.3 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -1347465837,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13912,
       "players" : [ 3348, 3244, 3238, 1629, 875 ],
       "options" : {
         "zzz" : 0,
@@ -2455,21 +1976,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151457,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.5.4 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -1347465837,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13913,
       "players" : [ 1722, 2868, 2894, 2226, 516 ],
       "options" : {
         "zzz" : 0,
@@ -2477,21 +1989,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151458,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.5.5 - Geradeaus Variante 1 | 5er Challenge | ZZZ=0",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : -1347465837,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13914,
       "players" : [ 1230, 725, 277, 1411, 2345 ],
       "options" : {
         "zzz" : 0,
@@ -2499,21 +2002,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151459,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.6.1 - Geradeaus Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1522310355,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13915,
       "players" : [ 516, 2345, 875, 213, 326 ],
       "options" : {
         "zzz" : 1,
@@ -2521,21 +2015,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151460,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.6.2 - Geradeaus Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1522310355,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13916,
       "players" : [ 2894, 2411, 3348, 1989, 1230 ],
       "options" : {
         "zzz" : 1,
@@ -2543,21 +2028,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151461,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.6.3 - Geradeaus Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1522310355,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13917,
       "players" : [ 1823, 1629, 1722, 2226, 2231 ],
       "options" : {
         "zzz" : 1,
@@ -2565,21 +2041,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151462,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.6.4 - Geradeaus Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1522310355,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13918,
       "players" : [ 277, 3238, 1175, 518, 3244 ],
       "options" : {
         "zzz" : 1,
@@ -2587,21 +2054,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151463,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 4.6.5 - Geradeaus Variante 1 | 5er Challenge | ZZZ=1",
-      "map" : {
-        "key" : "geradeaus",
-        "settings" : {
-          "cps" : 50,
-          "direction" : 90,
-          "length" : 500,
-          "night" : false,
-          "players" : 20,
-          "seed" : 1522310355,
-          "variation" : 0.2
-        }
-      },
+      "map" : 13919,
       "players" : [ 1411, 2937, 2868, 725, 3273 ],
       "options" : {
         "zzz" : 1,
@@ -2609,33 +2067,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151464,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.1.1 - u7 Map 13352 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -1524323616,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13923,
       "players" : [ 213, 2411, 1722, 3244, 1230 ],
       "options" : {
         "zzz" : 10,
@@ -2643,33 +2080,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151519,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.1.2 - u7 Map 13352 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -1524323616,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13949,
       "players" : [ 3273, 2231, 2894, 2345, 3348 ],
       "options" : {
         "zzz" : 10,
@@ -2677,33 +2093,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151520,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.1.3 - u7 Map 13352 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -1524323616,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13950,
       "players" : [ 3238, 725, 2868, 1823, 518 ],
       "options" : {
         "zzz" : 10,
@@ -2711,33 +2106,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151521,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.1.4 - u7 Map 13352 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -1524323616,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13951,
       "players" : [ 2226, 1411, 875, 326, 2937 ],
       "options" : {
         "zzz" : 10,
@@ -2745,33 +2119,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151522,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.1.5 - u7 Map 13352 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -1524323616,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13952,
       "players" : [ 1989, 277, 516, 1629, 1175 ],
       "options" : {
         "zzz" : 10,
@@ -2779,33 +2132,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151523,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.2.1 - u7 Map 13352 | 5er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1012407156,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13953,
       "players" : [ 1989, 2226, 1411, 518, 3244 ],
       "options" : {
         "zzz" : 8,
@@ -2813,33 +2145,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151524,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.2.2 - u7 Map 13352 | 5er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1012407156,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13954,
       "players" : [ 1823, 1230, 516, 3348, 2937 ],
       "options" : {
         "zzz" : 8,
@@ -2847,33 +2158,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151525,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.2.3 - u7 Map 13352 | 5er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1012407156,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13955,
       "players" : [ 2894, 1175, 875, 213, 2868 ],
       "options" : {
         "zzz" : 8,
@@ -2881,33 +2171,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151526,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.2.4 - u7 Map 13352 | 5er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1012407156,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13956,
       "players" : [ 277, 326, 725, 2411, 2231 ],
       "options" : {
         "zzz" : 8,
@@ -2915,33 +2184,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151527,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.2.5 - u7 Map 13352 | 5er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1012407156,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13957,
       "players" : [ 3273, 1629, 1722, 3238, 2345 ],
       "options" : {
         "zzz" : 8,
@@ -2949,33 +2197,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151528,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.3.1 - u7 Map 13352 | 5er Challenge | ZZZ=14",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 896283768,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13958,
       "players" : [ 2226, 725, 1989, 3238, 516 ],
       "options" : {
         "zzz" : 14,
@@ -2983,33 +2210,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151529,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.3.2 - u7 Map 13352 | 5er Challenge | ZZZ=14",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 896283768,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13959,
       "players" : [ 2937, 2345, 1175, 518, 3348 ],
       "options" : {
         "zzz" : 14,
@@ -3017,33 +2223,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151530,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.3.3 - u7 Map 13352 | 5er Challenge | ZZZ=14",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 896283768,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13960,
       "players" : [ 2894, 1629, 3273, 277, 2868 ],
       "options" : {
         "zzz" : 14,
@@ -3051,33 +2236,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151531,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.3.4 - u7 Map 13352 | 5er Challenge | ZZZ=14",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 896283768,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13961,
       "players" : [ 1722, 326, 1230, 3244, 1823 ],
       "options" : {
         "zzz" : 14,
@@ -3085,33 +2249,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151532,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.3.5 - u7 Map 13352 | 5er Challenge | ZZZ=14",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 896283768,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13962,
       "players" : [ 1411, 2231, 875, 213, 2411 ],
       "options" : {
         "zzz" : 14,
@@ -3119,33 +2262,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151533,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.4.1 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 578045475,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13963,
       "players" : [ 2226, 2411, 2345, 1823, 3348 ],
       "options" : {
         "zzz" : 13,
@@ -3153,33 +2275,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151534,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.4.2 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 578045475,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13964,
       "players" : [ 2231, 2868, 1989, 1230, 2937 ],
       "options" : {
         "zzz" : 13,
@@ -3187,33 +2288,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151535,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.4.3 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 578045475,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13965,
       "players" : [ 277, 1411, 3238, 2894, 326 ],
       "options" : {
         "zzz" : 13,
@@ -3221,33 +2301,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151536,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.4.4 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 578045475,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13966,
       "players" : [ 213, 518, 3273, 725, 1629 ],
       "options" : {
         "zzz" : 13,
@@ -3255,33 +2314,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151537,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.4.5 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 578045475,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13967,
       "players" : [ 1722, 875, 1175, 3244, 516 ],
       "options" : {
         "zzz" : 13,
@@ -3289,33 +2327,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151538,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.5.1 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -1898302448,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13968,
       "players" : [ 2937, 1629, 2226, 2411, 1722 ],
       "options" : {
         "zzz" : 13,
@@ -3323,33 +2340,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151539,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.5.2 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -1898302448,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13969,
       "players" : [ 213, 2345, 2894, 3244, 1989 ],
       "options" : {
         "zzz" : 13,
@@ -3357,33 +2353,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151540,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.5.3 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -1898302448,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13970,
       "players" : [ 516, 1411, 2231, 1823, 3273 ],
       "options" : {
         "zzz" : 13,
@@ -3391,33 +2366,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151541,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.5.4 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -1898302448,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13971,
       "players" : [ 326, 1175, 1230, 725, 3348 ],
       "options" : {
         "zzz" : 13,
@@ -3425,33 +2379,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151542,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.5.5 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -1898302448,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13972,
       "players" : [ 3238, 2868, 875, 518, 277 ],
       "options" : {
         "zzz" : 13,
@@ -3459,33 +2392,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151543,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.6.1 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1761994002,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13973,
       "players" : [ 3273, 3244, 2411, 1989, 277 ],
       "options" : {
         "zzz" : 13,
@@ -3493,33 +2405,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151544,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.6.2 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1761994002,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13974,
       "players" : [ 2937, 725, 1175, 3238, 2231 ],
       "options" : {
         "zzz" : 13,
@@ -3527,33 +2418,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151545,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.6.3 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1761994002,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13975,
       "players" : [ 2894, 1629, 1230, 516, 326 ],
       "options" : {
         "zzz" : 13,
@@ -3561,33 +2431,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151546,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.6.4 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1761994002,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13976,
       "players" : [ 1722, 2868, 3348, 213, 1411 ],
       "options" : {
         "zzz" : 13,
@@ -3595,33 +2444,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151547,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 5.6.5 - u7 Map 13352 | 5er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "DMNB",
-          "cps" : "124567:5",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 13352,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "X:X333",
-          "rotation" : 0,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1761994002,
-          "tile" : "",
-          "trim" : 1
-        }
-      },
+      "map" : 13977,
       "players" : [ 2345, 875, 1823, 2226, 518 ],
       "options" : {
         "zzz" : 13,
@@ -3629,33 +2457,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151548,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.1.1 - u7 Map 10024 | 5er Challenge | ZZZ=26",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -859554913,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14001,
       "players" : [ 3348, 518, 516, 2411, 2894 ],
       "options" : {
         "zzz" : 26,
@@ -3663,33 +2470,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151579,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.1.2 - u7 Map 10024 | 5er Challenge | ZZZ=26",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -859554913,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14002,
       "players" : [ 213, 1230, 277, 2226, 725 ],
       "options" : {
         "zzz" : 26,
@@ -3697,33 +2483,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151580,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.1.3 - u7 Map 10024 | 5er Challenge | ZZZ=26",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -859554913,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14003,
       "players" : [ 1823, 3238, 1989, 1411, 1629 ],
       "options" : {
         "zzz" : 26,
@@ -3731,33 +2496,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151581,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.1.4 - u7 Map 10024 | 5er Challenge | ZZZ=26",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -859554913,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14004,
       "players" : [ 3244, 2231, 2868, 326, 1722 ],
       "options" : {
         "zzz" : 26,
@@ -3765,33 +2509,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151582,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.1.5 - u7 Map 10024 | 5er Challenge | ZZZ=26",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -859554913,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14005,
       "players" : [ 2937, 2345, 1175, 3273, 875 ],
       "options" : {
         "zzz" : 26,
@@ -3799,33 +2522,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151583,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.2.1 - u7 Map 10024 | 5er Challenge | ZZZ=29",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -990703886,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14006,
       "players" : [ 1989, 326, 1722, 518, 1411 ],
       "options" : {
         "zzz" : 29,
@@ -3833,33 +2535,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151584,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.2.2 - u7 Map 10024 | 5er Challenge | ZZZ=29",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -990703886,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14007,
       "players" : [ 277, 2345, 1823, 213, 3238 ],
       "options" : {
         "zzz" : 29,
@@ -3867,33 +2548,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151585,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.2.3 - u7 Map 10024 | 5er Challenge | ZZZ=29",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -990703886,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14008,
       "players" : [ 875, 725, 1629, 2894, 3244 ],
       "options" : {
         "zzz" : 29,
@@ -3901,33 +2561,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151586,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.2.4 - u7 Map 10024 | 5er Challenge | ZZZ=29",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -990703886,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14009,
       "players" : [ 3273, 1230, 1175, 2226, 2231 ],
       "options" : {
         "zzz" : 29,
@@ -3935,33 +2574,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151587,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.2.5 - u7 Map 10024 | 5er Challenge | ZZZ=29",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : -990703886,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14010,
       "players" : [ 3348, 2868, 2937, 2411, 516 ],
       "options" : {
         "zzz" : 29,
@@ -3969,33 +2587,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151588,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.3.1 - u7 Map 10024 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 652344679,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14011,
       "players" : [ 1629, 2868, 2345, 1230, 3244 ],
       "options" : {
         "zzz" : 30,
@@ -4003,33 +2600,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151589,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.3.2 - u7 Map 10024 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 652344679,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14012,
       "players" : [ 1411, 1175, 2894, 2411, 518 ],
       "options" : {
         "zzz" : 30,
@@ -4037,33 +2613,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151590,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.3.3 - u7 Map 10024 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 652344679,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14013,
       "players" : [ 516, 3238, 213, 3273, 2231 ],
       "options" : {
         "zzz" : 30,
@@ -4071,33 +2626,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151591,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.3.4 - u7 Map 10024 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 652344679,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14014,
       "players" : [ 3348, 277, 1722, 2937, 1989 ],
       "options" : {
         "zzz" : 30,
@@ -4105,33 +2639,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151592,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.3.5 - u7 Map 10024 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 652344679,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14015,
       "players" : [ 326, 875, 725, 2226, 1823 ],
       "options" : {
         "zzz" : 30,
@@ -4139,33 +2652,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151593,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.4.1 - u7 Map 10024 | 5er Challenge | ZZZ=22",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1287383701,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14016,
       "players" : [ 3348, 3238, 3244, 2226, 1411 ],
       "options" : {
         "zzz" : 22,
@@ -4173,33 +2665,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151594,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.4.2 - u7 Map 10024 | 5er Challenge | ZZZ=22",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1287383701,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14017,
       "players" : [ 516, 2345, 326, 277, 2937 ],
       "options" : {
         "zzz" : 22,
@@ -4207,33 +2678,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151595,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.4.3 - u7 Map 10024 | 5er Challenge | ZZZ=22",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1287383701,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14018,
       "players" : [ 2894, 2231, 725, 1722, 518 ],
       "options" : {
         "zzz" : 22,
@@ -4241,33 +2691,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151596,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.4.4 - u7 Map 10024 | 5er Challenge | ZZZ=22",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1287383701,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14019,
       "players" : [ 1823, 1175, 213, 1629, 2868 ],
       "options" : {
         "zzz" : 22,
@@ -4275,33 +2704,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151597,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.4.5 - u7 Map 10024 | 5er Challenge | ZZZ=22",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 1287383701,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14020,
       "players" : [ 1230, 875, 1989, 3273, 2411 ],
       "options" : {
         "zzz" : 22,
@@ -4309,33 +2717,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151598,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.5.1 - u7 Map 10024 | 5er Challenge | ZZZ=25",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 60104757,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14021,
       "players" : [ 2226, 2937, 2894, 277, 1230 ],
       "options" : {
         "zzz" : 25,
@@ -4343,33 +2730,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151599,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.5.2 - u7 Map 10024 | 5er Challenge | ZZZ=25",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 60104757,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14022,
       "players" : [ 2345, 725, 2411, 1989, 2868 ],
       "options" : {
         "zzz" : 25,
@@ -4377,33 +2743,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151600,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.5.3 - u7 Map 10024 | 5er Challenge | ZZZ=25",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 60104757,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14023,
       "players" : [ 3244, 518, 516, 1175, 3273 ],
       "options" : {
         "zzz" : 25,
@@ -4411,33 +2756,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151601,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.5.4 - u7 Map 10024 | 5er Challenge | ZZZ=25",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 60104757,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14024,
       "players" : [ 213, 326, 1722, 1629, 875 ],
       "options" : {
         "zzz" : 25,
@@ -4445,33 +2769,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151602,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.5.5 - u7 Map 10024 | 5er Challenge | ZZZ=25",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 60104757,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14025,
       "players" : [ 1823, 2231, 3348, 1411, 3238 ],
       "options" : {
         "zzz" : 25,
@@ -4479,33 +2782,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151603,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.6.1 - u7 Map 10024 | 5er Challenge | ZZZ=25",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 800810709,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14026,
       "players" : [ 2894, 2231, 2345, 1989, 2226 ],
       "options" : {
         "zzz" : 25,
@@ -4513,33 +2795,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151604,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.6.2 - u7 Map 10024 | 5er Challenge | ZZZ=25",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 800810709,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14027,
       "players" : [ 326, 2868, 3273, 3348, 518 ],
       "options" : {
         "zzz" : 25,
@@ -4547,33 +2808,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151605,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.6.3 - u7 Map 10024 | 5er Challenge | ZZZ=25",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 800810709,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14028,
       "players" : [ 277, 875, 1411, 516, 1230 ],
       "options" : {
         "zzz" : 25,
@@ -4581,33 +2821,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151606,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.6.4 - u7 Map 10024 | 5er Challenge | ZZZ=25",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 800810709,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14029,
       "players" : [ 3238, 2411, 1722, 1175, 1823 ],
       "options" : {
         "zzz" : 25,
@@ -4615,33 +2834,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151607,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 6.6.5 - u7 Map 10024 | 5er Challenge | ZZZ=25",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "SRTDNB",
-          "cps" : "123456789:1*9",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 10024,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 0,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "",
-          "rotation" : -1,
-          "scaleX" : 1,
-          "scaleY" : 1,
-          "scaler" : "ultimate",
-          "seed" : 800810709,
-          "tile" : "1*3M",
-          "trim" : 1
-        }
-      },
+      "map" : 14030,
       "players" : [ 213, 2937, 3244, 725, 1629 ],
       "options" : {
         "zzz" : 25,
@@ -4649,20 +2847,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151608,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.1.1 - Couscous Variante 1 | 5er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : -299658266
-        }
-      },
+      "map" : 14057,
       "players" : [ 3273, 725, 3348, 277, 1823 ],
       "options" : {
         "zzz" : 12,
@@ -4670,20 +2860,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151643,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.1.2 - Couscous Variante 1 | 5er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : -299658266
-        }
-      },
+      "map" : 14058,
       "players" : [ 1411, 2937, 518, 1629, 2226 ],
       "options" : {
         "zzz" : 12,
@@ -4691,20 +2873,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151644,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.1.3 - Couscous Variante 1 | 5er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : -299658266
-        }
-      },
+      "map" : 14059,
       "players" : [ 3238, 2868, 516, 2894, 213 ],
       "options" : {
         "zzz" : 12,
@@ -4712,20 +2886,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151645,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.1.4 - Couscous Variante 1 | 5er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : -299658266
-        }
-      },
+      "map" : 14060,
       "players" : [ 1722, 1230, 1175, 1989, 326 ],
       "options" : {
         "zzz" : 12,
@@ -4733,20 +2899,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151646,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.1.5 - Couscous Variante 1 | 5er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : -299658266
-        }
-      },
+      "map" : 14061,
       "players" : [ 3244, 2231, 875, 2411, 2345 ],
       "options" : {
         "zzz" : 12,
@@ -4754,20 +2912,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151647,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.2.1 - Couscous Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 2095123635
-        }
-      },
+      "map" : 14062,
       "players" : [ 2226, 2411, 326, 516, 725 ],
       "options" : {
         "zzz" : 10,
@@ -4775,20 +2925,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151648,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.2.2 - Couscous Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 2095123635
-        }
-      },
+      "map" : 14063,
       "players" : [ 1823, 3244, 1989, 213, 1230 ],
       "options" : {
         "zzz" : 10,
@@ -4796,20 +2938,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151649,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.2.3 - Couscous Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 2095123635
-        }
-      },
+      "map" : 14064,
       "players" : [ 2231, 2868, 277, 1722, 875 ],
       "options" : {
         "zzz" : 10,
@@ -4817,20 +2951,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151650,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.2.4 - Couscous Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 2095123635
-        }
-      },
+      "map" : 14065,
       "players" : [ 2894, 1175, 1411, 2345, 2937 ],
       "options" : {
         "zzz" : 10,
@@ -4838,20 +2964,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151651,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.2.5 - Couscous Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 2095123635
-        }
-      },
+      "map" : 14066,
       "players" : [ 3348, 1629, 3238, 518, 3273 ],
       "options" : {
         "zzz" : 10,
@@ -4859,20 +2977,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151652,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.3.1 - Couscous Variante 1 | 5er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 2024024621
-        }
-      },
+      "map" : 14067,
       "players" : [ 516, 2345, 3238, 1230, 725 ],
       "options" : {
         "zzz" : 8,
@@ -4880,20 +2990,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151653,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.3.2 - Couscous Variante 1 | 5er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 2024024621
-        }
-      },
+      "map" : 14068,
       "players" : [ 3273, 2894, 1722, 2411, 213 ],
       "options" : {
         "zzz" : 8,
@@ -4901,20 +3003,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151654,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.3.3 - Couscous Variante 1 | 5er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 2024024621
-        }
-      },
+      "map" : 14069,
       "players" : [ 3348, 875, 1175, 2226, 1629 ],
       "options" : {
         "zzz" : 8,
@@ -4922,20 +3016,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151655,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.3.4 - Couscous Variante 1 | 5er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 2024024621
-        }
-      },
+      "map" : 14070,
       "players" : [ 2231, 2868, 326, 3244, 1411 ],
       "options" : {
         "zzz" : 8,
@@ -4943,20 +3029,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151656,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.3.5 - Couscous Variante 1 | 5er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 2024024621
-        }
-      },
+      "map" : 14071,
       "players" : [ 1823, 518, 277, 1989, 2937 ],
       "options" : {
         "zzz" : 8,
@@ -4964,20 +3042,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151657,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.4.1 - Couscous Variante 1 | 5er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 607342530
-        }
-      },
+      "map" : 14072,
       "players" : [ 2226, 2868, 2345, 1629, 1989 ],
       "options" : {
         "zzz" : 12,
@@ -4985,20 +3055,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151658,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.4.2 - Couscous Variante 1 | 5er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 607342530
-        }
-      },
+      "map" : 14073,
       "players" : [ 3238, 875, 2937, 1722, 1230 ],
       "options" : {
         "zzz" : 12,
@@ -5006,20 +3068,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151659,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.4.3 - Couscous Variante 1 | 5er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 607342530
-        }
-      },
+      "map" : 14074,
       "players" : [ 213, 518, 2411, 326, 277 ],
       "options" : {
         "zzz" : 12,
@@ -5027,20 +3081,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151660,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.4.4 - Couscous Variante 1 | 5er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 607342530
-        }
-      },
+      "map" : 14075,
       "players" : [ 3348, 3244, 2894, 725, 1175 ],
       "options" : {
         "zzz" : 12,
@@ -5048,20 +3094,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151661,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.4.5 - Couscous Variante 1 | 5er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 607342530
-        }
-      },
+      "map" : 14076,
       "players" : [ 1823, 516, 2231, 3273, 1411 ],
       "options" : {
         "zzz" : 12,
@@ -5069,20 +3107,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151662,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.5.1 - Couscous Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 1729460116
-        }
-      },
+      "map" : 14077,
       "players" : [ 2411, 1629, 1823, 1230, 2868 ],
       "options" : {
         "zzz" : 10,
@@ -5090,20 +3120,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151663,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.5.2 - Couscous Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 1729460116
-        }
-      },
+      "map" : 14078,
       "players" : [ 326, 2937, 3273, 3244, 3238 ],
       "options" : {
         "zzz" : 10,
@@ -5111,20 +3133,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151664,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.5.3 - Couscous Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 1729460116
-        }
-      },
+      "map" : 14079,
       "players" : [ 516, 1175, 875, 1989, 1411 ],
       "options" : {
         "zzz" : 10,
@@ -5132,20 +3146,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151665,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.5.4 - Couscous Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 1729460116
-        }
-      },
+      "map" : 14080,
       "players" : [ 2894, 2231, 3348, 213, 518 ],
       "options" : {
         "zzz" : 10,
@@ -5153,20 +3159,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151666,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.5.5 - Couscous Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : 1729460116
-        }
-      },
+      "map" : 14081,
       "players" : [ 1722, 277, 2226, 2345, 725 ],
       "options" : {
         "zzz" : 10,
@@ -5174,20 +3172,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151667,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.6.1 - Couscous Variante 1 | 5er Challenge | ZZZ=7",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : -1183055674
-        }
-      },
+      "map" : 14082,
       "players" : [ 518, 1230, 2231, 725, 2937 ],
       "options" : {
         "zzz" : 7,
@@ -5195,20 +3185,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151668,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.6.2 - Couscous Variante 1 | 5er Challenge | ZZZ=7",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : -1183055674
-        }
-      },
+      "map" : 14083,
       "players" : [ 3273, 875, 2894, 1823, 277 ],
       "options" : {
         "zzz" : 7,
@@ -5216,20 +3198,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151669,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.6.3 - Couscous Variante 1 | 5er Challenge | ZZZ=7",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : -1183055674
-        }
-      },
+      "map" : 14084,
       "players" : [ 3244, 516, 2226, 2411, 3238 ],
       "options" : {
         "zzz" : 7,
@@ -5237,20 +3211,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151670,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.6.4 - Couscous Variante 1 | 5er Challenge | ZZZ=7",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : -1183055674
-        }
-      },
+      "map" : 14085,
       "players" : [ 326, 1175, 1629, 2345, 1411 ],
       "options" : {
         "zzz" : 7,
@@ -5258,20 +3224,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151671,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 7.6.5 - Couscous Variante 1 | 5er Challenge | ZZZ=7",
-      "map" : {
-        "key" : "couscous",
-        "settings" : {
-          "cpfreq" : 15,
-          "dimx" : 50,
-          "dimy" : 50,
-          "matschepampe" : 50,
-          "night" : false,
-          "seed" : -1183055674
-        }
-      },
+      "map" : 14086,
       "players" : [ 3348, 1722, 1989, 213, 2868 ],
       "options" : {
         "zzz" : 7,
@@ -5279,23 +3237,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151672,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.1.1 - Irrkarten Variante 1 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -1844232000
-        }
-      },
+      "map" : 14088,
       "players" : [ 3348, 1230, 1411, 277, 3244 ],
       "options" : {
         "zzz" : 30,
@@ -5303,23 +3250,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151706,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.1.2 - Irrkarten Variante 1 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -1844232000
-        }
-      },
+      "map" : 14112,
       "players" : [ 1722, 518, 516, 2345, 1823 ],
       "options" : {
         "zzz" : 30,
@@ -5327,23 +3263,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151707,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.1.3 - Irrkarten Variante 1 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -1844232000
-        }
-      },
+      "map" : 14113,
       "players" : [ 326, 2894, 1989, 3238, 2231 ],
       "options" : {
         "zzz" : 30,
@@ -5351,23 +3276,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151708,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.1.4 - Irrkarten Variante 1 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -1844232000
-        }
-      },
+      "map" : 14114,
       "players" : [ 3273, 2226, 2868, 1175, 2937 ],
       "options" : {
         "zzz" : 30,
@@ -5375,23 +3289,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151709,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.1.5 - Irrkarten Variante 1 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -1844232000
-        }
-      },
+      "map" : 14115,
       "players" : [ 2411, 1629, 725, 875, 213 ],
       "options" : {
         "zzz" : 30,
@@ -5399,23 +3302,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151710,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.2.1 - Irrkarten Variante 1 | 5er Challenge | ZZZ=17",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 1349961367
-        }
-      },
+      "map" : 14116,
       "players" : [ 213, 1230, 2345, 1411, 518 ],
       "options" : {
         "zzz" : 17,
@@ -5423,23 +3315,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151711,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.2.2 - Irrkarten Variante 1 | 5er Challenge | ZZZ=17",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 1349961367
-        }
-      },
+      "map" : 14117,
       "players" : [ 2868, 725, 3273, 1989, 875 ],
       "options" : {
         "zzz" : 17,
@@ -5447,23 +3328,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151712,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.2.3 - Irrkarten Variante 1 | 5er Challenge | ZZZ=17",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 1349961367
-        }
-      },
+      "map" : 14118,
       "players" : [ 2231, 1175, 277, 1629, 516 ],
       "options" : {
         "zzz" : 17,
@@ -5471,23 +3341,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151713,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.2.4 - Irrkarten Variante 1 | 5er Challenge | ZZZ=17",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 1349961367
-        }
-      },
+      "map" : 14119,
       "players" : [ 2937, 2411, 1823, 3244, 3348 ],
       "options" : {
         "zzz" : 17,
@@ -5495,23 +3354,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151714,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.2.5 - Irrkarten Variante 1 | 5er Challenge | ZZZ=17",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 1349961367
-        }
-      },
+      "map" : 14120,
       "players" : [ 2226, 3238, 2894, 1722, 326 ],
       "options" : {
         "zzz" : 17,
@@ -5519,23 +3367,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151715,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.3.1 - Irrkarten Variante 1 | 5er Challenge | ZZZ=17",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -1407256584
-        }
-      },
+      "map" : 14121,
       "players" : [ 3348, 326, 875, 2345, 516 ],
       "options" : {
         "zzz" : 17,
@@ -5543,23 +3380,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151716,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.3.2 - Irrkarten Variante 1 | 5er Challenge | ZZZ=17",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -1407256584
-        }
-      },
+      "map" : 14122,
       "players" : [ 1722, 3273, 1411, 725, 2411 ],
       "options" : {
         "zzz" : 17,
@@ -5567,23 +3393,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151717,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.3.3 - Irrkarten Variante 1 | 5er Challenge | ZZZ=17",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -1407256584
-        }
-      },
+      "map" : 14123,
       "players" : [ 2894, 1629, 277, 3244, 518 ],
       "options" : {
         "zzz" : 17,
@@ -5591,23 +3406,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151718,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.3.4 - Irrkarten Variante 1 | 5er Challenge | ZZZ=17",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -1407256584
-        }
-      },
+      "map" : 14124,
       "players" : [ 3238, 1175, 213, 1823, 1230 ],
       "options" : {
         "zzz" : 17,
@@ -5615,23 +3419,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151719,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.3.5 - Irrkarten Variante 1 | 5er Challenge | ZZZ=17",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -1407256584
-        }
-      },
+      "map" : 14125,
       "players" : [ 2231, 2868, 2226, 2937, 1989 ],
       "options" : {
         "zzz" : 17,
@@ -5639,23 +3432,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151720,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.4.1 - Irrkarten Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 502513995
-        }
-      },
+      "map" : 14126,
       "players" : [ 3273, 1230, 1722, 1629, 2894 ],
       "options" : {
         "zzz" : 10,
@@ -5663,23 +3445,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151721,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.4.2 - Irrkarten Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 502513995
-        }
-      },
+      "map" : 14127,
       "players" : [ 213, 2937, 2345, 2231, 2411 ],
       "options" : {
         "zzz" : 10,
@@ -5687,23 +3458,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151722,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.4.3 - Irrkarten Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 502513995
-        }
-      },
+      "map" : 14128,
       "players" : [ 3238, 2868, 1175, 518, 875 ],
       "options" : {
         "zzz" : 10,
@@ -5711,23 +3471,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151723,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.4.4 - Irrkarten Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 502513995
-        }
-      },
+      "map" : 14129,
       "players" : [ 1823, 725, 1989, 326, 3348 ],
       "options" : {
         "zzz" : 10,
@@ -5735,23 +3484,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151724,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.4.5 - Irrkarten Variante 1 | 5er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 502513995
-        }
-      },
+      "map" : 14130,
       "players" : [ 3244, 516, 2226, 277, 1411 ],
       "options" : {
         "zzz" : 10,
@@ -5759,23 +3497,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151725,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.5.1 - Irrkarten Variante 1 | 5er Challenge | ZZZ=20",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 817106664
-        }
-      },
+      "map" : 14131,
       "players" : [ 213, 2226, 3273, 1230, 326 ],
       "options" : {
         "zzz" : 20,
@@ -5783,23 +3510,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151726,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.5.2 - Irrkarten Variante 1 | 5er Challenge | ZZZ=20",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 817106664
-        }
-      },
+      "map" : 14132,
       "players" : [ 2894, 725, 516, 2868, 2937 ],
       "options" : {
         "zzz" : 20,
@@ -5807,23 +3523,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151727,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.5.3 - Irrkarten Variante 1 | 5er Challenge | ZZZ=20",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 817106664
-        }
-      },
+      "map" : 14133,
       "players" : [ 277, 1175, 1722, 2411, 3238 ],
       "options" : {
         "zzz" : 20,
@@ -5831,23 +3536,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151728,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.5.4 - Irrkarten Variante 1 | 5er Challenge | ZZZ=20",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 817106664
-        }
-      },
+      "map" : 14134,
       "players" : [ 1823, 2231, 1629, 875, 3244 ],
       "options" : {
         "zzz" : 20,
@@ -5855,23 +3549,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151729,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.5.5 - Irrkarten Variante 1 | 5er Challenge | ZZZ=20",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : 817106664
-        }
-      },
+      "map" : 14135,
       "players" : [ 1989, 1411, 518, 3348, 2345 ],
       "options" : {
         "zzz" : 20,
@@ -5879,23 +3562,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151730,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.6.1 - Irrkarten Variante 1 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -874595437
-        }
-      },
+      "map" : 14136,
       "players" : [ 1411, 2868, 277, 326, 2411 ],
       "options" : {
         "zzz" : 30,
@@ -5903,23 +3575,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151731,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.6.2 - Irrkarten Variante 1 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -874595437
-        }
-      },
+      "map" : 14137,
       "players" : [ 3348, 1722, 2231, 1230, 516 ],
       "options" : {
         "zzz" : 30,
@@ -5927,23 +3588,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151732,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.6.3 - Irrkarten Variante 1 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -874595437
-        }
-      },
+      "map" : 14138,
       "players" : [ 3238, 2937, 1629, 1989, 213 ],
       "options" : {
         "zzz" : 30,
@@ -5951,23 +3601,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151733,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.6.4 - Irrkarten Variante 1 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -874595437
-        }
-      },
+      "map" : 14139,
       "players" : [ 518, 725, 2226, 875, 3244 ],
       "options" : {
         "zzz" : 30,
@@ -5975,23 +3614,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151734,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 8.6.5 - Irrkarten Variante 1 | 5er Challenge | ZZZ=30",
-      "map" : {
-        "key" : "irrkarten",
-        "settings" : {
-          "Raum_x" : 10,
-          "Raum_y" : 10,
-          "dimx" : 8,
-          "dimy" : 8,
-          "night" : false,
-          "numCP" : 9,
-          "p_Sackgassen" : 70,
-          "players" : 5,
-          "seed" : -874595437
-        }
-      },
+      "map" : 14140,
       "players" : [ 1823, 2894, 1175, 2345, 3273 ],
       "options" : {
         "zzz" : 30,
@@ -5999,12 +3627,15 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151735,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.1.1 - ZickZack Variante 1 | 5er Challenge | ZZZ=12",
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6035,6 +3666,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6065,6 +3697,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6095,6 +3728,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6125,6 +3759,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6155,6 +3790,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6185,6 +3821,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6215,6 +3852,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6245,6 +3883,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6275,6 +3914,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6305,6 +3945,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6335,6 +3976,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6365,6 +4007,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6395,6 +4038,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6425,6 +4069,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6455,6 +4100,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6485,6 +4131,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6515,6 +4162,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6545,6 +4193,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6575,6 +4224,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6605,6 +4255,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6635,6 +4286,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6665,6 +4317,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6695,6 +4348,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6725,6 +4379,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6755,6 +4410,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6785,6 +4441,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6815,6 +4472,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6845,6 +4503,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -6875,6 +4534,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "LNXLNX",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 120,
@@ -12665,6 +10325,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -12695,6 +10356,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -12725,6 +10387,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -12755,6 +10418,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -12785,6 +10449,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -12815,6 +10480,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -12845,6 +10511,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -12875,6 +10542,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -12905,6 +10573,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -12935,6 +10604,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -12965,6 +10635,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -12995,6 +10666,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13025,6 +10697,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13055,6 +10728,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13085,6 +10759,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13115,6 +10790,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13145,6 +10821,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13175,6 +10852,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13205,6 +10883,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13235,6 +10914,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13265,6 +10945,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13295,6 +10976,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13325,6 +11007,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13355,6 +11038,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13385,6 +11069,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13415,6 +11100,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13445,6 +11131,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13475,6 +11162,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13505,6 +11193,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -13535,6 +11224,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "NPVTTVPNNPVTTVPNNPVTTVPNNPVTTVPN",
           "cps" : 9,
           "cross" : 1,
           "dimXMax" : 80,
@@ -18575,6 +16265,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18605,6 +16296,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18635,6 +16327,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18665,6 +16358,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18695,6 +16389,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18725,6 +16420,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18755,6 +16451,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18785,6 +16482,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18815,6 +16513,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18845,6 +16544,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18875,6 +16575,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18905,6 +16606,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18935,6 +16637,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18965,6 +16668,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -18995,6 +16699,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19025,6 +16730,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19055,6 +16761,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19085,6 +16792,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19115,6 +16823,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19145,6 +16854,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19175,6 +16885,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19205,6 +16916,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19235,6 +16947,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19265,6 +16978,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19295,6 +17009,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19325,6 +17040,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19355,6 +17071,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19385,6 +17102,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19415,6 +17133,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
@@ -19445,6 +17164,7 @@
       "map" : {
         "key" : "zickzack",
         "settings" : {
+          "background" : "GLTWNNWTLGGLTWNNWTLG",
           "cps" : 8,
           "cross" : 1,
           "dimXMax" : 55,
