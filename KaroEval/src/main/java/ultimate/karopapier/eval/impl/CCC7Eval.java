@@ -41,6 +41,14 @@ public class CCC7Eval extends CCCEvalNew
 	
 	protected String gameToLink(int challenge, int game)
 	{
-		return WikiUtil.createLink(getGame(challenge, game), (challenge + 1) + "." + (game / 5 + 1) + "." + (game % 5 + 1) );
+		switch(getRules(challenge).getNumberOfPlayers()) {
+			case 4:
+				return WikiUtil.createLink(getGame(challenge, game), (challenge + 1) + "." + (game / 6 + 1) + "." + (game % 6 + 1) );
+			case 6:
+				return WikiUtil.createLink(getGame(challenge, game), (challenge + 1) + "." + (game / 4 + 1) + "." + (game % 4 + 1) );
+			case 5: 
+			default:
+				return WikiUtil.createLink(getGame(challenge, game), (challenge + 1) + "." + (game / 5 + 1) + "." + (game % 5 + 1) );
+		}
 	}
 }
