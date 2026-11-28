@@ -3,15 +3,12 @@ package ultimate.karomuskel.ui;
 import java.io.IOException;
 import java.util.Objects;
 import java.util.Properties;
-import java.util.concurrent.ExecutionException;
-import java.util.concurrent.TimeUnit;
-import java.util.concurrent.TimeoutException;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-import ultimate.karoapi4j.KaroWikiAPI;
 import ultimate.karoapi4j.utils.PropertiesUtil;
+import ultimate.karoapi4j.utils.URLLoader;
 import ultimate.karoapi4j.utils.Version;
 
 public abstract class Language
@@ -42,11 +39,8 @@ public abstract class Language
 	private static String					changelog				= null;
 	private static Version					availableVersion		= null;
 
-	private static KaroWikiAPI				wikiAPI					= null;
-
 	public static boolean load(String language)
 	{
-		wikiAPI = new KaroWikiAPI();
 		if("debug".equalsIgnoreCase(language))
 		{
 			debug = true;
@@ -168,20 +162,21 @@ public abstract class Language
 
 		if(changelog == null)
 		{
-			try
-			{
-				changelog = wikiAPI.getContent(PAGE_CHANGELOG, KaroWikiAPI.FORMAT_HTML).get(10, TimeUnit.SECONDS);
+			// do not use the API as it requires to be logged in
+			
+			String fullPage = new URLLoader("https://wiki.karopapier.de/KaroMUSKEL/Changelog").doGet().get();
+			
+			String start = "<ul>";
+			String end = "<li>Minivorschau für Karten</li></ul>";
+			
+			int startIndex = fullPage.indexOf(start) + start.length();
+			int endIndex = fullPage.indexOf(end) + end.length();
+					
+			changelog = fullPage.substring(startIndex, endIndex);
 
-//				System.out.println("---------------------------------------");
-//				System.out.println(changelog);
-//				System.out.println("---------------------------------------");
-
-			}
-			catch(InterruptedException | ExecutionException | TimeoutException e)
-			{
-				logger.error(e);
-				return e.getMessage();
-			}
+//			System.out.println("---------------------------------------");
+//			System.out.println(changelog);
+//			System.out.println("---------------------------------------");
 		}
 		return changelog;
 	}
