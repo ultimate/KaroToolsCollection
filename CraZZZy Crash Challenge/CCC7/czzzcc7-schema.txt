@@ -39,7 +39,7 @@ ${TOTAL}
 
 * Die kleine Zahl in Klammern gibt an, wie viele Rennen der Spieler in dieser Challenge noch NICHT BEENDET hat. Steht da nichts, dann hat der Spieler alle Rennen dieser Challenge beendet.
 * Für rausgeworfene/ausgestiegene Spieler wird die Zugzahl künstlich auf den Wert des langsamsten Spielers erhöht, damit diese keine unverdienten Punkte bekommen
-* Im Gegensatz zu den vorherigen CCCs hat sich das Bewertungsschema geändert. Details gibt es auf der [[CraZZZy_Crash_Challenge#CCC6|CCC-Übersicht]]
+* Erläuterung zu den Regeln und zur Wertung gibt es auf der [[CraZZZy_Crash_Challenge#CCC6|CCC-Übersicht]]
 
 == Durchführungstatus ==
 
@@ -57,6 +57,8 @@ Hinweis: den Status der einzelnen Challenges gibt es jetzt neu oben unter [[#Cha
 * '''04.10.2026 10:09''' Spiele teilweise erstellt - dafür aber auch teilweise doppelt: die Spiele {{Rennen|151058|Spiel 151058}} bis {{Rennen|151074|Spiel 151074}}
 * '''04.10.2026 12:47''' Fehler korrigiert und fehlende Spiele erstellt
 * '''05.10.2026 09:25''' Spiel-Nummerierung in der Detailwertung korrigiert
+* '''11.10.2026 04:05''' Der Generator hat Karten mit zu wenig Spielern erstellt, weshalb die Erstellung einiger Spiele fehlgeschlagen ist
+* '''11.10.2026 17:49''' Fehler korrigiert und fehlende Spiele erstellt
 
 
 [[Kategorie:Meisterschaft]]

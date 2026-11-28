@@ -44,26 +44,145 @@ Folgende Challenges werden bei der CraZZZy Crash Challenge 7 gefahren:
 ||17
 ||ja
 ||30
-||2026.10.04 09:58
+||2026.10.04 07:58
+||29
+||1
+||2026.11.21 14:02
+||8874
+||59.16
+||209
+||1.39
+|-
+
+||[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 2|Challenge 2]]
+||[[u7]]
+||25
+||5
+||25
+||ja
+||30
+||2026.10.11 02:01
 ||30
 ||0
 ||
-||893
-||5.95
-||19
-||0.13
+||8389
+||55.93
+||139
+||0.93
+|-
+
+||[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 3|Challenge 3]]
+||[[bagger]]
+||25
+||5
+||2
+||ja
+||30
+||2026.10.18 02:00
+||29
+||1
+||2026.11.27 19:58
+||5805
+||38.70
+||382
+||2.55
+|-
+
+||[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 4|Challenge 4]]
+||[[geradeaus]]
+||25
+||5
+||0
+||ja
+||30
+||2026.10.25 03:00
+||30
+||0
+||
+||4650
+||31.00
+||163
+||1.09
+|-
+
+||[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 5|Challenge 5]]
+||[[u7]]
+||25
+||5
+||10
+||ja
+||30
+||2026.11.01 03:00
+||30
+||0
+||
+||3422
+||22.81
+||133
+||0.89
+|-
+
+||[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 6|Challenge 6]]
+||[[u7]]
+||25
+||5
+||26
+||ja
+||30
+||2026.11.08 03:00
+||30
+||0
+||
+||2464
+||16.43
+||57
+||0.38
+|-
+
+||[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 7|Challenge 7]]
+||[[couscous]]
+||25
+||5
+||12
+||ja
+||30
+||2026.11.15 03:00
+||30
+||0
+||
+||1585
+||10.57
+||17
+||0.11
+|-
+
+||[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 8|Challenge 8]]
+||[[irrkarten]]
+||25
+||5
+||30
+||ja
+||30
+||2026.11.22 03:00
+||30
+||0
+||
+||592
+||3.95
+||17
+||0.11
 |-
 
 | colspan=6|Gesamt-Statistik
 ||750
-||2026.10.04 09:58
-||30
-||0
-||
-||893
-||0.24
-||19
-||0.01
+||2026.10.04 07:58
+||238
+||2
+||2026.11.27 19:58
+||35781
+||9.54
+||1117
+||0.30
 |-
 |}
 
@@ -83,6 +202,13 @@ Folgende Challenges werden bei der CraZZZy Crash Challenge 7 gefahren:
 !|Platz
 !|Spieler
 !|[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 1|1]]
+!|[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 2|2]]
+!|[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 3|3]]
+!|[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 4|4]]
+!|[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 5|5]]
+!|[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 6|6]]
+!|[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 7|7]]
+!|[[CraZZZy Crash Challenge 7 - Detailwertung Challenge 8|8]]
 !|Züge (gesamt)
 !|Crashs (gesamt)
 !|Endergebnis
@@ -91,253 +217,428 @@ Folgende Challenges werden bei der CraZZZy Crash Challenge 7 gefahren:
 |-
 
 ||1.
-||'''[[Benutzer:quabla|quabla]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||27
-| style="background:#AAFFAA;"|9
-||'''23'''
-||0
-||'''50'''
+||'''[[Benutzer:ultimate|ultimate]]'''
+| style="background:#AAFFAA;"|49&nbsp;<span style="font-size:50%">(5)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1659
+||65
+||'''261'''
+||1
+||'''397'''
 |-
 
 ||2.
-||'''[[Benutzer:Zebrahead|Zebrahead]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||44
-||2
-||'''23'''
-||0
-||'''50'''
+||'''[[Benutzer:Foley|Foley]]'''
+||47&nbsp;<span style="font-size:50%">(5)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1618
+||64
+||'''259'''
+||1
+||'''395'''
 |-
 
 ||3.
-||'''[[Benutzer:augsteinboson|augsteinboson]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||17
-||1
-||'''23'''
-||0
-||'''50'''
+||'''[[Benutzer:quabla|quabla]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#AAFFAA;"|'''50&nbsp;<span style="font-size:50%">(4)</span>'''
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1674
+| style="background:#AAFFAA;"|101
+||'''262'''
+||2
+||'''391'''
 |-
 
 ||4.
-||'''[[Benutzer:Ben Mor|Ben Mor]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||26
-||1
-||'''23'''
+||'''[[Benutzer:eisbaer04|eisbaer04]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1427
+||75
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||5.
-||'''[[Benutzer:ultimate|ultimate]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||30
-||1
-||'''23'''
+||'''[[Benutzer:Ben Mor|Ben Mor]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1457
+||68
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||6.
-||'''[[Benutzer:yeahpopdoll|yeahpopdoll]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||34
-||1
-||'''23'''
+||'''[[Benutzer:Yashem|Yashem]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1302
+||61
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||7.
-||'''[[Benutzer:eisbaer04|eisbaer04]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||38
-||1
-||'''23'''
+||'''[[Benutzer:Wobbel|Wobbel]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1045
+||50
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||8.
 ||'''[[Benutzer:sparrows bruder|sparrows bruder]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1593
 ||43
-||1
-||'''23'''
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
-|| 
-||'''[[Benutzer:Foley|Foley]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||43
-||1
-||'''23'''
+||9.
+||'''[[Benutzer:cachito|cachito]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1420
+||40
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||10.
-||'''[[Benutzer:eris|eris]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||50
-||1
-||'''23'''
+||'''[[Benutzer:MaLeFaz|MaLeFaz]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1248
+||36
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||11.
-||'''[[Benutzer:hasi|hasi]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-| style="background:#AAFFAA;"|9
-| style="background:#FFAAAA;"|0
-||'''23'''
+||'''[[Benutzer:Zebrahead|Zebrahead]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1575
+||35
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
-|| 
-||'''[[Benutzer:Karaser|Karaser]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-| style="background:#AAFFAA;"|9
-| style="background:#FFAAAA;"|0
-||'''23'''
+||12.
+||'''[[Benutzer:ulli|ulli]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1526
+||34
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||13.
-||'''[[Benutzer:Michael|Michael]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||14
-| style="background:#FFAAAA;"|0
-||'''23'''
+||'''[[Benutzer:Karaser|Karaser]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1021
+||32
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||14.
-||'''[[Benutzer:MaLeFaz|MaLeFaz]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||25
-| style="background:#FFAAAA;"|0
-||'''23'''
+||'''[[Benutzer:Sayri|Sayri]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||784
+||30
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||15.
-||'''[[Benutzer:Sayri|Sayri]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||26
-| style="background:#FFAAAA;"|0
-||'''23'''
+||'''[[Benutzer:recke|recke]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1312
+||27
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||16.
-||'''[[Benutzer:Wobbel|Wobbel]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||28
-| style="background:#FFAAAA;"|0
-||'''23'''
+||'''[[Benutzer:Gargleblaster|Gargleblaster]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1407
+||24
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||17.
-||'''[[Benutzer:Yashem|Yashem]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||30
-| style="background:#FFAAAA;"|0
-||'''23'''
+||'''[[Benutzer:hasi|hasi]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||931
+||21
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||18.
-||'''[[Benutzer:cachito|cachito]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||31
-| style="background:#FFAAAA;"|0
-||'''23'''
+||'''[[Benutzer:Michael|Michael]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||949
+||16
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||19.
-||'''[[Benutzer:recke|recke]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||32
-| style="background:#FFAAAA;"|0
-||'''23'''
+||'''[[Benutzer:zucker|zucker]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1296
+||16
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
-|| 
-||'''[[Benutzer:Gargleblaster|Gargleblaster]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||32
-| style="background:#FFAAAA;"|0
-||'''23'''
+||20.
+||'''[[Benutzer:augsteinboson|augsteinboson]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#AAFFAA;"|662
+| style="background:#FFAAAA;"|15
+||'''252'''
 ||0
-||'''50'''
+||'''389'''
 |-
 
 ||21.
-||'''[[Benutzer:ulli|ulli]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||33
-| style="background:#FFAAAA;"|0
-||'''23'''
-||0
-||'''50'''
+||'''[[Benutzer:eris|eris]]'''
+||47&nbsp;<span style="font-size:50%">(5)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1693
+||64
+||'''259'''
+||1
+||'''376'''
 |-
 
 ||22.
-||'''[[Benutzer:zucker|zucker]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||43
-| style="background:#FFAAAA;"|0
-||'''23'''
-||0
-||'''50'''
+||'''[[Benutzer:A300|A300]]'''
+||46&nbsp;<span style="font-size:50%">(5)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+||45&nbsp;<span style="font-size:50%">(5)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1615
+||69
+||'''263'''
+||2
+||'''351'''
 |-
 
 ||23.
-||'''[[Benutzer:A300|A300]]'''
-| style="background:#FFAAAA;"|23&nbsp;<span style="font-size:50%">(6)</span>
-||46
-| style="background:#FFAAAA;"|0
-||'''23'''
-||0
-||'''50'''
+||'''[[Benutzer:yeahpopdoll|yeahpopdoll]]'''
+| style="background:#FFAAAA;"|40&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+||48&nbsp;<span style="font-size:50%">(5)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1722
+||55
+||'''260'''
+||1
+||'''349'''
 |-
 
 ||24.
 ||'''[[Benutzer:aristarch|aristarch]]'''
-| style="background:#AAFFAA;"|25&nbsp;<span style="font-size:50%">(5)</span>
-||45
-| style="background:#FFAAAA;"|0
-||'''25'''
-||1
-||'''4'''
+||42&nbsp;<span style="font-size:50%">(5)</span>
+| style="background:#FFAAAA;"|24&nbsp;<span style="font-size:50%">(6)</span>
+||45&nbsp;<span style="font-size:50%">(5)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|48&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+||1676
+||49
+||'''259'''
+||2
+||'''328'''
 |-
 
 ||25.
 ||'''[[Benutzer:HX|HX]]'''
+||42
 | style="background:#AAFFAA;"|25
-| style="background:#FFAAAA;"|138
-| style="background:#FFAAAA;"|0
-||'''25'''
-||6
-||'''4'''
+||44&nbsp;<span style="font-size:50%">(5)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#AAFFAA;"|'''50&nbsp;<span style="font-size:50%">(5)</span>'''
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|25&nbsp;<span style="font-size:50%">(6)</span>
+| style="background:#FFAAAA;"|3169
+||27
+||'''261'''
+||14
+||'''231'''
 |-
 |}
 
@@ -345,7 +646,7 @@ Folgende Challenges werden bei der CraZZZy Crash Challenge 7 gefahren:
 
 * Die kleine Zahl in Klammern gibt an, wie viele Rennen der Spieler in dieser Challenge noch NICHT BEENDET hat. Steht da nichts, dann hat der Spieler alle Rennen dieser Challenge beendet.
 * Für rausgeworfene/ausgestiegene Spieler wird die Zugzahl künstlich auf den Wert des langsamsten Spielers erhöht, damit diese keine unverdienten Punkte bekommen
-* Im Gegensatz zu den vorherigen CCCs hat sich das Bewertungsschema geändert. Details gibt es auf der [[CraZZZy_Crash_Challenge#CCC6|CCC-Übersicht]]
+* Erläuterung zu den Regeln und zur Wertung gibt es auf der [[CraZZZy_Crash_Challenge#CCC6|CCC-Übersicht]]
 
 == Durchführungstatus ==
 
@@ -363,6 +664,8 @@ Hinweis: den Status der einzelnen Challenges gibt es jetzt neu oben unter [[#Cha
 * '''04.10.2026 10:09''' Spiele teilweise erstellt - dafür aber auch teilweise doppelt: die Spiele {{Rennen|151058|Spiel 151058}} bis {{Rennen|151074|Spiel 151074}}
 * '''04.10.2026 12:47''' Fehler korrigiert und fehlende Spiele erstellt
 * '''05.10.2026 09:25''' Spiel-Nummerierung in der Detailwertung korrigiert
+* '''11.10.2026 04:05''' Der Generator hat Karten mit zu wenig Spielern erstellt, weshalb die Erstellung einiger Spiele fehlgeschlagen ist
+* '''11.10.2026 17:49''' Fehler korrigiert und fehlende Spiele erstellt
 
 
 [[Kategorie:Meisterschaft]]
