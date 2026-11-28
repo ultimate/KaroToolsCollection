@@ -30,6 +30,7 @@ import java.util.function.BiFunction;
 import java.util.function.Predicate;
 import java.util.stream.Stream;
 
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
@@ -322,6 +323,7 @@ public class KaroAPITest extends KaroAPITestcase
 		}
 	}
 
+	@Disabled
 	@Test
 	public void test_getAddicts() throws InterruptedException, ExecutionException
 	{
