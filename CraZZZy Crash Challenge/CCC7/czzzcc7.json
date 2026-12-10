@@ -3632,27 +3632,7 @@
       "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.1.1 - ZickZack Variante 1 | 4er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "75",
-          "seed" : 150088410,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14156,
       "players" : [ 213, 3348, 277, 3273 ],
       "options" : {
         "zzz" : 12,
@@ -3660,30 +3640,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151806,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.1.2 - ZickZack Variante 1 | 4er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "75",
-          "seed" : 150088410,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14157,
       "players" : [ 326, 1629, 518, 2411 ],
       "options" : {
         "zzz" : 12,
@@ -3691,30 +3653,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151807,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.1.3 - ZickZack Variante 1 | 4er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "75",
-          "seed" : 150088410,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14158,
       "players" : [ 1722, 3244, 1175, 1411 ],
       "options" : {
         "zzz" : 12,
@@ -3722,30 +3666,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151808,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.1.4 - ZickZack Variante 1 | 4er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "75",
-          "seed" : 150088410,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14159,
       "players" : [ 3238, 875, 2345, 2868 ],
       "options" : {
         "zzz" : 12,
@@ -3753,30 +3679,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151809,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.1.5 - ZickZack Variante 1 | 4er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "75",
-          "seed" : 150088410,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14160,
       "players" : [ 2231, 725, 1989, 1823 ],
       "options" : {
         "zzz" : 12,
@@ -3784,30 +3692,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151810,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.1.6 - ZickZack Variante 1 | 4er Challenge | ZZZ=12",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "75",
-          "seed" : 150088410,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14161,
       "players" : [ 516, 2937, 2894, 1230 ],
       "options" : {
         "zzz" : 12,
@@ -3815,30 +3705,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151811,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.2.1 - ZickZack Variante 1 | 4er Challenge | ZZZ=14",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "37",
-          "seed" : 938162147,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14162,
       "players" : [ 1989, 277, 3244, 2345 ],
       "options" : {
         "zzz" : 14,
@@ -3846,30 +3718,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151812,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.2.2 - ZickZack Variante 1 | 4er Challenge | ZZZ=14",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "37",
-          "seed" : 938162147,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14163,
       "players" : [ 2411, 1823, 2894, 1411 ],
       "options" : {
         "zzz" : 14,
@@ -3877,30 +3731,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151813,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.2.3 - ZickZack Variante 1 | 4er Challenge | ZZZ=14",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "37",
-          "seed" : 938162147,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14164,
       "players" : [ 3348, 3238, 725, 2231 ],
       "options" : {
         "zzz" : 14,
@@ -3908,30 +3744,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151814,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.2.4 - ZickZack Variante 1 | 4er Challenge | ZZZ=14",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "37",
-          "seed" : 938162147,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14165,
       "players" : [ 213, 1175, 326, 2868 ],
       "options" : {
         "zzz" : 14,
@@ -3939,30 +3757,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151815,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.2.5 - ZickZack Variante 1 | 4er Challenge | ZZZ=14",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "37",
-          "seed" : 938162147,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14166,
       "players" : [ 2937, 875, 1722, 1230 ],
       "options" : {
         "zzz" : 14,
@@ -3970,30 +3770,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151816,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.2.6 - ZickZack Variante 1 | 4er Challenge | ZZZ=14",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "37",
-          "seed" : 938162147,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14167,
       "players" : [ 3273, 1629, 518, 516 ],
       "options" : {
         "zzz" : 14,
@@ -4001,30 +3783,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151817,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.3.1 - ZickZack Variante 1 | 4er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "57",
-          "seed" : -345911021,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14168,
       "players" : [ 1722, 518, 3244, 2868 ],
       "options" : {
         "zzz" : 13,
@@ -4032,30 +3796,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151818,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.3.2 - ZickZack Variante 1 | 4er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "57",
-          "seed" : -345911021,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14169,
       "players" : [ 1989, 2411, 2894, 1411 ],
       "options" : {
         "zzz" : 13,
@@ -4063,30 +3809,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151819,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.3.3 - ZickZack Variante 1 | 4er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "57",
-          "seed" : -345911021,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14170,
       "players" : [ 1175, 725, 213, 2345 ],
       "options" : {
         "zzz" : 13,
@@ -4094,30 +3822,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151820,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.3.4 - ZickZack Variante 1 | 4er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "57",
-          "seed" : -345911021,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14171,
       "players" : [ 326, 2937, 3273, 3348 ],
       "options" : {
         "zzz" : 13,
@@ -4125,30 +3835,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151821,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.3.5 - ZickZack Variante 1 | 4er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "57",
-          "seed" : -345911021,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14172,
       "players" : [ 2231, 3238, 277, 1230 ],
       "options" : {
         "zzz" : 13,
@@ -4156,30 +3848,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151822,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.3.6 - ZickZack Variante 1 | 4er Challenge | ZZZ=13",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "57",
-          "seed" : -345911021,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14173,
       "players" : [ 1823, 1629, 516, 875 ],
       "options" : {
         "zzz" : 13,
@@ -4187,30 +3861,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151823,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.4.1 - ZickZack Variante 1 | 4er Challenge | ZZZ=11",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "38",
-          "seed" : 1184530010,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14174,
       "players" : [ 1411, 875, 213, 2231 ],
       "options" : {
         "zzz" : 11,
@@ -4218,30 +3874,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151824,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.4.2 - ZickZack Variante 1 | 4er Challenge | ZZZ=11",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "38",
-          "seed" : 1184530010,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14175,
       "players" : [ 518, 1230, 3273, 2411 ],
       "options" : {
         "zzz" : 11,
@@ -4249,30 +3887,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151825,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.4.3 - ZickZack Variante 1 | 4er Challenge | ZZZ=11",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "38",
-          "seed" : 1184530010,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14176,
       "players" : [ 1989, 516, 3244, 326 ],
       "options" : {
         "zzz" : 11,
@@ -4280,30 +3900,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151826,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.4.4 - ZickZack Variante 1 | 4er Challenge | ZZZ=11",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "38",
-          "seed" : 1184530010,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14177,
       "players" : [ 2868, 3348, 1629, 2345 ],
       "options" : {
         "zzz" : 11,
@@ -4311,30 +3913,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151827,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.4.5 - ZickZack Variante 1 | 4er Challenge | ZZZ=11",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "38",
-          "seed" : 1184530010,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14178,
       "players" : [ 277, 725, 2937, 1823 ],
       "options" : {
         "zzz" : 11,
@@ -4342,30 +3926,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151828,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.4.6 - ZickZack Variante 1 | 4er Challenge | ZZZ=11",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "38",
-          "seed" : 1184530010,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14179,
       "players" : [ 2894, 3238, 1175, 1722 ],
       "options" : {
         "zzz" : 11,
@@ -4373,30 +3939,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151829,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.5.1 - ZickZack Variante 1 | 4er Challenge | ZZZ=15",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "71",
-          "seed" : -1489749899,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14180,
       "players" : [ 1230, 2868, 725, 3273 ],
       "options" : {
         "zzz" : 15,
@@ -4404,30 +3952,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151830,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.5.2 - ZickZack Variante 1 | 4er Challenge | ZZZ=15",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "71",
-          "seed" : -1489749899,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14181,
       "players" : [ 1175, 2411, 3244, 3348 ],
       "options" : {
         "zzz" : 15,
@@ -4435,30 +3965,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151831,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.5.3 - ZickZack Variante 1 | 4er Challenge | ZZZ=15",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "71",
-          "seed" : -1489749899,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14182,
       "players" : [ 213, 1823, 516, 1989 ],
       "options" : {
         "zzz" : 15,
@@ -4466,30 +3978,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151832,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.5.4 - ZickZack Variante 1 | 4er Challenge | ZZZ=15",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "71",
-          "seed" : -1489749899,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14183,
       "players" : [ 518, 3238, 875, 2345 ],
       "options" : {
         "zzz" : 15,
@@ -4497,30 +3991,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151833,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.5.5 - ZickZack Variante 1 | 4er Challenge | ZZZ=15",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "71",
-          "seed" : -1489749899,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14184,
       "players" : [ 277, 326, 1629, 1722 ],
       "options" : {
         "zzz" : 15,
@@ -4528,30 +4004,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151834,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.5.6 - ZickZack Variante 1 | 4er Challenge | ZZZ=15",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "71",
-          "seed" : -1489749899,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14185,
       "players" : [ 1411, 2231, 2937, 2894 ],
       "options" : {
         "zzz" : 15,
@@ -4559,30 +4017,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151835,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.6.1 - ZickZack Variante 1 | 4er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "61",
-          "seed" : 1323425929,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14186,
       "players" : [ 213, 1411, 3348, 875 ],
       "options" : {
         "zzz" : 10,
@@ -4590,30 +4030,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151836,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.6.2 - ZickZack Variante 1 | 4er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "61",
-          "seed" : 1323425929,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14187,
       "players" : [ 2345, 2411, 326, 1823 ],
       "options" : {
         "zzz" : 10,
@@ -4621,30 +4043,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151837,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.6.3 - ZickZack Variante 1 | 4er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "61",
-          "seed" : 1323425929,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14188,
       "players" : [ 3273, 1989, 518, 2231 ],
       "options" : {
         "zzz" : 10,
@@ -4652,30 +4056,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151838,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.6.4 - ZickZack Variante 1 | 4er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "61",
-          "seed" : 1323425929,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14189,
       "players" : [ 3238, 725, 3244, 2894 ],
       "options" : {
         "zzz" : 10,
@@ -4683,30 +4069,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151839,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.6.5 - ZickZack Variante 1 | 4er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "61",
-          "seed" : 1323425929,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14190,
       "players" : [ 1175, 277, 1629, 2937 ],
       "options" : {
         "zzz" : 10,
@@ -4714,30 +4082,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151840,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 9.6.6 - ZickZack Variante 1 | 4er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "zickzack",
-        "settings" : {
-          "background" : "LNXLNX",
-          "cps" : 9,
-          "cross" : 1,
-          "dimXMax" : 120,
-          "dimYMax" : 120,
-          "length" : 29,
-          "night" : false,
-          "obstacles" : "61",
-          "seed" : 1323425929,
-          "startAngle" : -1,
-          "widthMax" : 6,
-          "widthMin" : 2,
-          "zackMax" : 50,
-          "zackMin" : 25,
-          "zickMax" : 180,
-          "zickMin" : 0
-        }
-      },
+      "map" : 14191,
       "players" : [ 1722, 516, 2868, 1230 ],
       "options" : {
         "zzz" : 10,
@@ -4745,33 +4095,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 151841,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.1.1 - u7 Map 217 | 6er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -431579627,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14204,
       "players" : [ 213, 2937, 2894, 3244, 2345, 3348 ],
       "options" : {
         "zzz" : 8,
@@ -4779,33 +4108,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152338,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.1.2 - u7 Map 217 | 6er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -431579627,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14205,
       "players" : [ 516, 2868, 1629, 1823, 3238, 518 ],
       "options" : {
         "zzz" : 8,
@@ -4813,33 +4121,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152339,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.1.3 - u7 Map 217 | 6er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -431579627,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14206,
       "players" : [ 1411, 725, 326, 1175, 2231, 875 ],
       "options" : {
         "zzz" : 8,
@@ -4847,33 +4134,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152340,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.1.4 - u7 Map 217 | 6er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -431579627,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14207,
       "players" : [ 1722, 3273, 1989, 2411, 277, 1230 ],
       "options" : {
         "zzz" : 8,
@@ -4881,33 +4147,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152341,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.2.1 - u7 Map 217 | 6er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -979260504,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14208,
       "players" : [ 1823, 875, 277, 1175, 2894, 2231 ],
       "options" : {
         "zzz" : 8,
@@ -4915,33 +4160,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152342,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.2.2 - u7 Map 217 | 6er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -979260504,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14209,
       "players" : [ 3244, 1230, 326, 2868, 2345, 213 ],
       "options" : {
         "zzz" : 8,
@@ -4949,33 +4173,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152343,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.2.3 - u7 Map 217 | 6er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -979260504,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14210,
       "players" : [ 1411, 1629, 3273, 2937, 3238, 518 ],
       "options" : {
         "zzz" : 8,
@@ -4983,33 +4186,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152344,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.2.4 - u7 Map 217 | 6er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -979260504,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14211,
       "players" : [ 516, 725, 2411, 3348, 1989, 1722 ],
       "options" : {
         "zzz" : 8,
@@ -5017,33 +4199,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152345,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.3.1 - u7 Map 217 | 6er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -1269344430,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14212,
       "players" : [ 1989, 875, 3238, 326, 277, 3273 ],
       "options" : {
         "zzz" : 8,
@@ -5051,33 +4212,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152346,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.3.2 - u7 Map 217 | 6er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -1269344430,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14213,
       "players" : [ 518, 725, 2937, 1411, 1722, 1175 ],
       "options" : {
         "zzz" : 8,
@@ -5085,33 +4225,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152347,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.3.3 - u7 Map 217 | 6er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -1269344430,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14214,
       "players" : [ 1230, 2894, 516, 3348, 2345, 2231 ],
       "options" : {
         "zzz" : 8,
@@ -5119,33 +4238,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152348,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.3.4 - u7 Map 217 | 6er Challenge | ZZZ=8",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -1269344430,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14215,
       "players" : [ 213, 2411, 3244, 1823, 1629, 2868 ],
       "options" : {
         "zzz" : 8,
@@ -5153,33 +4251,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152349,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.4.1 - u7 Map 217 | 6er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : 1171335794,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14216,
       "players" : [ 2231, 2345, 277, 2868, 1411, 2937 ],
       "options" : {
         "zzz" : 10,
@@ -5187,33 +4264,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152350,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.4.2 - u7 Map 217 | 6er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : 1171335794,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14217,
       "players" : [ 3348, 3238, 1722, 3244, 1175, 2411 ],
       "options" : {
         "zzz" : 10,
@@ -5221,33 +4277,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152351,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.4.3 - u7 Map 217 | 6er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : 1171335794,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14218,
       "players" : [ 518, 2894, 1989, 1230, 326, 875 ],
       "options" : {
         "zzz" : 10,
@@ -5255,33 +4290,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152352,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.4.4 - u7 Map 217 | 6er Challenge | ZZZ=10",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : 1171335794,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14219,
       "players" : [ 213, 725, 3273, 1629, 1823, 516 ],
       "options" : {
         "zzz" : 10,
@@ -5289,33 +4303,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152353,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.5.1 - u7 Map 217 | 6er Challenge | ZZZ=7",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -1749311069,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14220,
       "players" : [ 1722, 2345, 1823, 2231, 326, 3273 ],
       "options" : {
         "zzz" : 7,
@@ -5323,33 +4316,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152354,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.5.2 - u7 Map 217 | 6er Challenge | ZZZ=7",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -1749311069,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14221,
       "players" : [ 3348, 277, 213, 2868, 2937, 3244 ],
       "options" : {
         "zzz" : 7,
@@ -5357,33 +4329,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152355,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.5.3 - u7 Map 217 | 6er Challenge | ZZZ=7",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -1749311069,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14222,
       "players" : [ 516, 1629, 518, 1411, 1230, 875 ],
       "options" : {
         "zzz" : 7,
@@ -5391,33 +4342,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152356,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.5.4 - u7 Map 217 | 6er Challenge | ZZZ=7",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -1749311069,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14223,
       "players" : [ 1175, 725, 2894, 2411, 3238, 1989 ],
       "options" : {
         "zzz" : 7,
@@ -5425,33 +4355,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152357,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.6.1 - u7 Map 217 | 6er Challenge | ZZZ=7",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -1823551806,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14224,
       "players" : [ 326, 2937, 3273, 2894, 2231, 2868 ],
       "options" : {
         "zzz" : 7,
@@ -5459,33 +4368,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152358,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.6.2 - u7 Map 217 | 6er Challenge | ZZZ=7",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -1823551806,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14225,
       "players" : [ 277, 725, 518, 2345, 875, 1722 ],
       "options" : {
         "zzz" : 7,
@@ -5493,33 +4381,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152359,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.6.3 - u7 Map 217 | 6er Challenge | ZZZ=7",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -1823551806,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14226,
       "players" : [ 213, 1175, 1230, 1989, 1411, 516 ],
       "options" : {
         "zzz" : 7,
@@ -5527,33 +4394,12 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152360,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 10.6.4 - u7 Map 217 | 6er Challenge | ZZZ=7",
-      "map" : {
-        "key" : "u7",
-        "settings" : {
-          "actions" : "MSRTDNB",
-          "cps" : "123456789:2*2",
-          "finishes" : 5,
-          "inputMapIsNight" : false,
-          "mapPlayers" : "",
-          "mid" : 217,
-          "night" : false,
-          "players" : 8,
-          "redistCPs" : 1,
-          "redistFinishes" : 1,
-          "redistStarts" : 1,
-          "remap" : "123456789:O",
-          "rotation" : 0,
-          "scaleX" : 2,
-          "scaleY" : 2,
-          "scaler" : "ultimate",
-          "seed" : -1823551806,
-          "tile" : "3M*1",
-          "trim" : 1
-        }
-      },
+      "map" : 14227,
       "players" : [ 3348, 1823, 3238, 3244, 2411, 1629 ],
       "options" : {
         "zzz" : 7,
@@ -5561,7 +4407,9 @@
         "startdirection" : "free",
         "crashallowed" : "allowed"
       },
-      "tags" : [ "CCC" ]
+      "tags" : [ "CCC" ],
+      "game" : 152361,
+      "created" : true
     }, {
       "name" : "CraZZZy Crash Challenge 7 - Challenge 11.1.1 - u7 Map 99 | 4er Challenge | ZZZ=14",
       "map" : {
@@ -6808,7 +5656,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1811645659,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -6842,7 +5690,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1811645659,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -6876,7 +5724,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1811645659,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -6910,7 +5758,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1811645659,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -6944,7 +5792,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 720732789,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -6978,7 +5826,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 720732789,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7012,7 +5860,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 720732789,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7046,7 +5894,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 720732789,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7080,7 +5928,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 2120854007,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7114,7 +5962,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 2120854007,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7148,7 +5996,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 2120854007,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7182,7 +6030,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 2120854007,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7216,7 +6064,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1632674048,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7250,7 +6098,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1632674048,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7284,7 +6132,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1632674048,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7318,7 +6166,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1632674048,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7352,7 +6200,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1708265834,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7386,7 +6234,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1708265834,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7420,7 +6268,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1708265834,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7454,7 +6302,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1708265834,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7488,7 +6336,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1644554633,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7522,7 +6370,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1644554633,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7556,7 +6404,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1644554633,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7590,7 +6438,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1644554633,
-          "tile" : "1*7M",
+          "tile" : "1*3M",
           "trim" : 1
         }
       },
@@ -7624,7 +6472,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1252593957,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -7658,7 +6506,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1252593957,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -7692,7 +6540,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1252593957,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -7726,7 +6574,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1252593957,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -7760,7 +6608,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1252593957,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -7794,7 +6642,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -1252593957,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -7828,7 +6676,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1379350853,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -7862,7 +6710,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1379350853,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -7896,7 +6744,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1379350853,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -7930,7 +6778,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1379350853,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -7964,7 +6812,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1379350853,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -7998,7 +6846,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1379350853,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8032,7 +6880,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1686789410,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8066,7 +6914,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1686789410,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8100,7 +6948,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1686789410,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8134,7 +6982,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1686789410,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8168,7 +7016,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1686789410,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8202,7 +7050,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1686789410,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8236,7 +7084,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1214184823,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8270,7 +7118,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1214184823,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8304,7 +7152,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1214184823,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8338,7 +7186,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1214184823,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8372,7 +7220,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1214184823,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8406,7 +7254,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1214184823,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8440,7 +7288,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1039698423,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8474,7 +7322,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1039698423,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8508,7 +7356,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1039698423,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8542,7 +7390,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1039698423,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8576,7 +7424,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1039698423,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8610,7 +7458,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : 1039698423,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8644,7 +7492,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -261176634,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8678,7 +7526,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -261176634,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8712,7 +7560,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -261176634,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8746,7 +7594,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -261176634,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8780,7 +7628,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -261176634,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -8814,7 +7662,7 @@
           "scaleY" : 1,
           "scaler" : "ultimate",
           "seed" : -261176634,
-          "tile" : "3M*3M",
+          "tile" : "2M*2M",
           "trim" : 1
         }
       },
@@ -19291,7 +18139,7 @@
         "scaleY" : 0.7,
         "scaler" : "ultimate",
         "seed" : 501885321,
-        "tile" : "3M*3M",
+        "tile" : "2M*2M",
         "trim" : 1
       }
     } ],
@@ -19339,7 +18187,7 @@
         "scaleY" : 0.7,
         "scaler" : "ultimate",
         "seed" : 117479951,
-        "tile" : "3M*3M",
+        "tile" : "2M*2M",
         "trim" : 1
       }
     } ],
@@ -19702,7 +18550,7 @@
         "scaleY" : 0.7,
         "scaler" : "ultimate",
         "seed" : 1994567961,
-        "tile" : "3M*3M",
+        "tile" : "2M*2M",
         "trim" : 1
       }
     } ],
@@ -19747,7 +18595,7 @@
         "scaleY" : 0.7,
         "scaler" : "ultimate",
         "seed" : -1726356833,
-        "tile" : "3M*3M",
+        "tile" : "2M*2M",
         "trim" : 1
       }
     } ],
@@ -19792,7 +18640,7 @@
         "scaleY" : 0.7,
         "scaler" : "ultimate",
         "seed" : 654800556,
-        "tile" : "3M*3M",
+        "tile" : "2M*2M",
         "trim" : 1
       }
     } ],
@@ -19837,7 +18685,7 @@
         "scaleY" : 0.7,
         "scaler" : "ultimate",
         "seed" : -455245911,
-        "tile" : "3M*3M",
+        "tile" : "2M*2M",
         "trim" : 1
       }
     } ],
@@ -21109,7 +19957,7 @@
         "scaleY" : 1,
         "scaler" : "ultimate",
         "seed" : -1811645659,
-        "tile" : "1*7M",
+        "tile" : "1*3M",
         "trim" : 1
       }
     } ],
@@ -21133,7 +19981,7 @@
         "scaleY" : 1,
         "scaler" : "ultimate",
         "seed" : 720732789,
-        "tile" : "1*7M",
+        "tile" : "1*3M",
         "trim" : 1
       }
     } ],
@@ -21157,7 +20005,7 @@
         "scaleY" : 1,
         "scaler" : "ultimate",
         "seed" : 2120854007,
-        "tile" : "1*7M",
+        "tile" : "1*3M",
         "trim" : 1
       }
     } ],
@@ -21181,7 +20029,7 @@
         "scaleY" : 1,
         "scaler" : "ultimate",
         "seed" : 1632674048,
-        "tile" : "1*7M",
+        "tile" : "1*3M",
         "trim" : 1
       }
     } ],
@@ -21205,7 +20053,7 @@
         "scaleY" : 1,
         "scaler" : "ultimate",
         "seed" : 1708265834,
-        "tile" : "1*7M",
+        "tile" : "1*3M",
         "trim" : 1
       }
     } ],
@@ -21229,7 +20077,7 @@
         "scaleY" : 1,
         "scaler" : "ultimate",
         "seed" : -1644554633,
-        "tile" : "1*7M",
+        "tile" : "1*3M",
         "trim" : 1
       }
     } ],
@@ -21253,7 +20101,7 @@
         "scaleY" : 1,
         "scaler" : "ultimate",
         "seed" : -1252593957,
-        "tile" : "3M*3M",
+        "tile" : "2M*2M",
         "trim" : 1
       }
     } ],
@@ -21277,7 +20125,7 @@
         "scaleY" : 1,
         "scaler" : "ultimate",
         "seed" : 1379350853,
-        "tile" : "3M*3M",
+        "tile" : "2M*2M",
         "trim" : 1
       }
     } ],
@@ -21301,7 +20149,7 @@
         "scaleY" : 1,
         "scaler" : "ultimate",
         "seed" : 1686789410,
-        "tile" : "3M*3M",
+        "tile" : "2M*2M",
         "trim" : 1
       }
     } ],
@@ -21325,7 +20173,7 @@
         "scaleY" : 1,
         "scaler" : "ultimate",
         "seed" : 1214184823,
-        "tile" : "3M*3M",
+        "tile" : "2M*2M",
         "trim" : 1
       }
     } ],
@@ -21349,7 +20197,7 @@
         "scaleY" : 1,
         "scaler" : "ultimate",
         "seed" : 1039698423,
-        "tile" : "3M*3M",
+        "tile" : "2M*2M",
         "trim" : 1
       }
     } ],
@@ -21373,7 +20221,7 @@
         "scaleY" : 1,
         "scaler" : "ultimate",
         "seed" : -261176634,
-        "tile" : "3M*3M",
+        "tile" : "2M*2M",
         "trim" : 1
       }
     } ],
