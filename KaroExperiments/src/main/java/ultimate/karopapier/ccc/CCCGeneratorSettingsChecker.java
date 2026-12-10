@@ -2,7 +2,9 @@ package ultimate.karopapier.ccc;
 
 import java.io.File;
 import java.io.IOException;
+import java.util.Arrays;
 import java.util.HashSet;
+import java.util.List;
 import java.util.Objects;
 import java.util.Properties;
 import java.util.Random;
@@ -41,10 +43,12 @@ public class CCCGeneratorSettingsChecker
 			Set<Long> generatorsChecked = new HashSet<>();
 			Random rnd = new Random();
 			
-			int i = 0;
+			List<Integer> challengesToCheck = Arrays.asList(12, 13); // real index, starting at 1
+			int challengeIndex = "CraZZZy Crash Challenge 7 - Challenge ".length();
+			
+			int challenge;
 			for(PlannedGame pg: gs.getGames().get("Balanced")) {
 				if(pg.getMap() instanceof Generator) {
-					
 					Generator g = (Generator) pg.getMap();
 					long hash = Objects.hash(g.getKey(), g.getSettings());
 					
@@ -53,9 +57,10 @@ public class CCCGeneratorSettingsChecker
 					if(pg.isCreated())
 						continue;
 					
-					System.out.println("analyzing #" + (i++) + ": " + pg.getName() + ": " + g.toSettingsString(false));
+					challenge = Integer.parseInt(pg.getName().substring(challengeIndex, challengeIndex + 2));
+					System.out.println("analyzing: " + pg.getName() + ": " + g.toSettingsString(false));
 					
-//					if(i > 12*6) {
+					if(challengesToCheck.contains(challenge)) {
 						boolean ok = false;
 						boolean first = true;
 						do
@@ -76,7 +81,7 @@ public class CCCGeneratorSettingsChecker
 								System.out.println(" \t-> ERROR!");
 							}
 						} while(!ok);
-//					}
+					}
 					generatorsChecked.add(hash);
 				}
 			}
